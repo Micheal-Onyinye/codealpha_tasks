@@ -24,4 +24,4 @@ It allows the player to guess a word letter by letter, with a maximum of 6 incor
 Open terminal/command prompt, navigate to the project folder, and run:
 
 ```bash
-python main.py
+python Hangman.py
